@@ -1,4 +1,47 @@
 {
-  "updatedAt": "20261223",
-  "etfs": {}
+  "updatedAt": "20261224",
+  "etfs": {
+    "1q": {
+      "name": "1Q 단기금융채액티브",
+      "ticker": "463290",
+      "date": "20261224",
+      "count": 10
+    },
+    "tiger": {
+      "name": "TIGER 단기채권액티브",
+      "ticker": "272580",
+      "date": "20261224",
+      "count": 75
+    },
+    "kosef": {
+      "name": "KOSEF 단기자금",
+      "ticker": "130730",
+      "date": "20261224",
+      "count": 14
+    },
+    "rise": {
+      "name": "RISE 단기국공채액티브",
+      "ticker": "272560",
+      "date": "20261224",
+      "count": 20
+    },
+    "heroes": {
+      "name": "히어로즈 단기채권ESG액티브",
+      "ticker": "419890",
+      "date": "20261224",
+      "count": 24
+    },
+    "kodex-plus": {
+      "name": "KODEX 단기채권PLUS",
+      "ticker": "214980",
+      "date": "20261224",
+      "count": 43
+    },
+    "kodex": {
+      "name": "KODEX 단기채권",
+      "ticker": "153130",
+      "date": "20261224",
+      "count": 16
+    }
+  }
 }
